@@ -15,16 +15,10 @@ https://doi.org/10.1007/s10596-017-9624-5.
 ## Additional dependencies
 * [distmesh](http://persson.berkeley.edu/distmesh/)
 
-## Using ad-micp in macOS with GNU Octave
-In macOs using GNU Octave, it is possible to run some of the examples, but
-the latest version (6.3.0) fails to run the scripts where distmesh is used
-to build the grids (in Octave blogs it is written this issue in macs might
-be fixed soon) while an older version (6.1.0) can sucessfully run distmesh
-but it fails to run the CO2 assessment using the 'TwoPhaseWaterGasModel'.
-Then, for running ad-micp in macOs using Octave, for now we recommend to
-use the version 6.1.0, and for assessing the CO2 distribution using the
-simple 'CO2Model' in the co2_assessment folder (see/run e.g.,
-publications/paper_A/micp_3Dfls).
+## Changes respect to the 2021b release
+* Removing the instructions to edit the files to run the examples in GNU
+Octave since this is not necessary for the latest GNU Octave (6.4.0) and
+mrst (2022a) releases.
 
 ## Changes respect to the 2021a release
 * Adding new commented numerical examples to show complete workflow for
