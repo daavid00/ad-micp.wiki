@@ -15,6 +15,11 @@ https://doi.org/10.1007/s10596-017-9624-5.
 ## Additional dependencies
 * [distmesh](http://persson.berkeley.edu/distmesh/)
 
+## Changes respect to the 2024b release
+* Starting from mrst-2024b, now the main code of [_MRST is hosted in GitHub_](https://github.com/SINTEF-AppliedCompSci/MRST); then the CI
+is updated to test ad-micp using MRST from GitHub instead of bitbucket. 
+* The tests are now split into two, and more details on how to run them is added.
+
 ## Changes respect to the 2021b release
 * Removing the instructions to edit the files to run the examples in GNU
 Octave since this is not necessary for the latest GNU Octave (6.4.0) and
